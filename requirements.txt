@@ -1,0 +1,6 @@
+regex>=2024.5.15
+emoji>=2.10.1
+nltk>=3.9
+spacy>=3.7.4
+pyspellchecker>=0.8.1
+num2words>=0.5.13
